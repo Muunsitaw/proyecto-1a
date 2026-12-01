@@ -1,4 +1,4 @@
-# proyecto integrador de primer semestre
+# Proyecto integrador de primer semestre
 Solución en Java de dos problemas, documentada con una página web y trabajada en equipo con ramas y Pull Request.
 
 ## Resumen

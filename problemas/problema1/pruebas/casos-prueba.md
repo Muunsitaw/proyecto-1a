@@ -12,7 +12,7 @@
 | **6** | $x_1 = 7$<br>$y_1 = 7$<br>$x_2 = 7$<br>$y_2 = 7$ | $\Delta x = 7 - 7 = 0$<br>$\Delta y = 7 - 7 = 0$<br>$d = \sqrt{0^2 + 0^2} = \sqrt{0} = 0$ | $\Delta x = 0$<br>$\Delta y = 0$<br>$d = 0.00$ | No se puede realizar el cálculo de 2 puntos iguales | **No** |
 | **7** | $x_1 = 1.5$<br>$y_1 = 2.5$<br>$x_2 = 4.0$<br>$y_2 = 6.5$ | $\Delta x = 4.0 - 1.5 = 2.5$<br>$\Delta y = 6.5 - 2.5 = 4.0$<br>$d = \sqrt{2.5^2 + 4.0^2} = \sqrt{22.25} \approx 4.7169$ | $\Delta x = 2.50$<br>$\Delta y = 4.00$<br>$d = 4.72$ | $\Delta x = 2.50$<br>$\Delta y = 4.00$<br>$d = 4.72$ | **Sí** |
 | **8** | $x_1 = 5.23$<br>$y_1 = 6.45$<br>$x_2 = 1.11$<br>$y_2 = 3.14$ | $\Delta x = 1.11 - 5.23 = -4.12$<br>$\Delta y = 3.14 - 6.45 = -3.31$<br>$d = \sqrt{(-4.12)^2 + (-3.31)^2} = \sqrt{27.9305} \approx 5.2849$ | $\Delta x = -4.12$<br>$\Delta y = -3.31$<br>$d = 5.28$ | $\Delta x = -4.12$<br>$\Delta y = -3.31$<br>$d = 5.28$ | **Sí** |
-| **9** | $x_1 = -3$<br>$y_1 = -4$<br>$x_2 = 2$<br>$y_2 = 8$ | $\Delta x = 2 - (-3) = 5$<br>$\Delta y = 8 - (-4) = 12$<br>$d = \sqrt{5^2 + 12^2} = \sqrt{169} = 13$ | $\Delta x = 5$<br>$\Delta y = 12$<br>$d = 13.00$ | $\Delta x = 5$<br>$\Delta y = 12$<br>$d = 13.00$ | **Sí** |
+| **9** | $x_1 = -.$<br>$y_1 = -4$<br>$x_2 = 2$<br>$y_2 = 8$ | Datos inadecuados en un campo | Error | Ingrese coordenadas válidas | **No** |
 | **10** | $x_1 = -100.5$<br>$y_1 = 200.0$<br>$x_2 = -400.5$<br>$y_2 = -200.0$ | $\Delta x = -400.5 - (-100.5) = -300.0$<br>$\Delta y = -200.0 - 200.0 = -400.0$<br>$d = \sqrt{(-300)^2 + (-400)^2} = \sqrt{250000} = 500$ | $\Delta x = -300.00$<br>$\Delta y = -400.00$<br>$d = 500.00$ | $\Delta x = -300.00$<br>$\Delta y = -400.00$<br>$d = 500.00$ | **Sí** |
 
 ### ESPECIFICACIONES:
