@@ -16,6 +16,7 @@
 | T14 | Daniela V. M. | daann-n | Preparar la presentación final y guardarla en presentacion/. Ensayar una exposición de doce minutos con participación de todos. | docs/presentacion | Muunsitaw | Integrada | https://github.com/Muunsitaw/proyecto-1a/pull/39 |
 | T15 | Ángel de J. C. J. | AngelDeJesusContrerasJimenez | Completar README.md con resumen, integrantes y enlaces a los entregables y al registro de tareas. | docs/portada-repo | Muunsitaw | Integradada | https://github.com/Muunsitaw/proyecto-1a/pull/42 |
 | T16 | Eduardo C. A. | EduardoCorAl260110218 | Revisar la entrega completa, corregir enlaces o documentación pendientes y registrar la revisión en docs/revision-final.md. | revision/final | Muunsitaw | Integrada | https://github.com/Muunsitaw/proyecto-1a/pull/47 |
+| Corrección adicional | Eduardo C. A. | EduardoCorAl260110218 | Realizar correcciones adicionales | correccion/adicionales | Muunsitaw | Integrada | https://github.com/Muunsitaw/proyecto-1a/pull/49 |
 
 ## Enlace URL web
 - [Página web del proyecto](https://muunsitaw.github.io/proyecto-1a/) 
